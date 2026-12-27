@@ -1,10 +1,19 @@
 # Project Explanation
 
-## Setup 
+## Setup
 
-````
-pip install pyserial
-````
+BaudSniffer supports Python 3.11 and newer.
+
+```bash
+python -m pip install .
+```
+
+For an editable development installation:
+
+```bash
+python -m pip install -e .
+python -m unittest discover -s tests
+```
 
 
 ## Short Explanation
