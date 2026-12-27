@@ -12,7 +12,10 @@ For an editable development installation:
 
 ```bash
 python -m pip install -e .
-python -m unittest discover -s tests
+python -m pip install -e ".[test]"
+python -m coverage erase
+python -m coverage run -m unittest discover -s tests
+python -m coverage report --fail-under=100
 ```
 
 
